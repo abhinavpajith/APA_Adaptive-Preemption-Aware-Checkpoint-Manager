@@ -1,0 +1,48 @@
+templates:
+  apa-quick-gpu:
+    resources:
+      gpu_type: RTX_3060
+      region: us-east
+    checkpoint:
+      size_gb: 1.0
+      pattern: "*.ckpt.json"
+      atomic: true
+    budget:
+      max_hourly_rate: 0.10
+      max_cost_usd: 1.00
+
+  apa-pytorch:
+    resources:
+      gpu_type: RTX_4090
+      region: us-east
+    checkpoint:
+      size_gb: 8.0
+      pattern: "*.pt"
+      atomic: true
+    budget:
+      max_hourly_rate: 0.42
+      max_cost_usd: 5.00
+
+  apa-md-sim:
+    resources:
+      gpu_type: RTX_3060
+      region: eu-west
+    checkpoint:
+      size_gb: 2.0
+      pattern: "restart.*"
+      atomic: true
+    budget:
+      max_hourly_rate: 0.10
+      max_cost_usd: 3.00
+
+  apa-batch-cpu:
+    resources:
+      gpu_type: RTX_3060
+      region: eu-west
+    checkpoint:
+      size_gb: 0.5
+      pattern: "*.state.json"
+      atomic: true
+    budget:
+      max_hourly_rate: 0.05
+      max_cost_usd: 0.50
