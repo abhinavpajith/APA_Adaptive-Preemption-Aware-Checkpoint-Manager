@@ -1,6 +1,0 @@
-name_prefix: apa-sweep
-template_job: configs/apa_job.yaml
-matrix:
-  GPU_TYPE: [RTX_3060, RTX_4090]
-  REGION: [us-east, eu-west]
-  CKPT_GB: [2, 8, 16]
