@@ -46,3 +46,15 @@ templates:
     budget:
       max_hourly_rate: 0.05
       max_cost_usd: 0.50
+
+  apa-a100-llm:
+    resources:
+      gpu_type: A100_40GB
+      region: us-east
+    checkpoint:
+      size_gb: 20.0
+      pattern: "*.safetensors"
+      atomic: true
+    budget:
+      max_hourly_rate: 1.15
+      max_cost_usd: 10.00
